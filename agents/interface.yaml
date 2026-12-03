@@ -1,0 +1,20 @@
+interface:
+  display_name: "证据搜索与决策报告"
+  short_description: "用多源搜索、反证和可追溯台账支持决策"
+  default_prompt: "使用 $evidence-search-report 核实这个决策问题，交付报告、证据台账和搜索记录。"
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "generic"
+  activation:
+    mode: "auto"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    generic: "neutral-source"
